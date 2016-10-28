@@ -20,9 +20,7 @@ Diseño derivado de las [Teselas P2 de Penrose](https://github.com/Obijuan/3D-pa
 
 | Fotos   |           |
 |------------|----------|
-| [[|width=300px]]     | [[|width=300px]] | 
-| [[|width=300px]]     | [[|width=300px]] | 
-
+| [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-25-Teselas-P2-Penrose-Tecnola-La-Rueca/images/Teselas-penrose-Tecnolab-2.png|width=300px]]     | [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-25-Teselas-P2-Penrose-Tecnola-La-Rueca/images/Teselas-penrose-Tecnolab-1.jpg|width=300px]] | 
 
 ## Autor
 
