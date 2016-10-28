@@ -26,7 +26,7 @@ Diseño derivado de las [Teselas P2 de Penrose](https://github.com/Obijuan/3D-pa
 
 ![](https://github.com/TecnoLab/Objetos-3D/raw/master/wiki/LogoTecnolab.png)
 
-* [Juan González Gómez](https://github.com/Obijuan) (Obijuan) - Tecnolab - La Rueca
+* [Juan González Gómez](https://github.com/Obijuan) (Obijuan) - [Tecnolab-La Rueca](http://tecnolab.larueca.info/)
 
 ## Licencia
 
