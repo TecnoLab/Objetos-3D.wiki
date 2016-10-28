@@ -6,7 +6,7 @@
 
 ## Introducción
 
-Diseño derivado de las [Teselas P2 de Penrose](https://github.com/Obijuan/3D-parts/wiki/Piezas-para-la-Teselaci%C3%B3n-de-Penrose-P2), personalizadas con los textos "**Tecnolab**" y "**La Rueca**". Se han impreso unas cuantas para participar desde **Tecnolab-La Rueca** en el [Reto 2016 de la OSHWDEM Coruña](https://oshwdem.org/2016/10/reto-clone-wars-oshwdem-2016/), donde se va a construir la *teselación aperiórica de Penrose* con el mayor número de teselas hasta el momento
+Diseño derivado de las [Teselas P2 de Penrose](https://github.com/Obijuan/3D-parts/wiki/Piezas-para-la-Teselaci%C3%B3n-de-Penrose-P2), personalizadas con los textos "**Tecnolab**" y "**La Rueca**". Se han impreso unas cuantas para participar desde [Tecnolab-La Rueca](http://tecnolab.larueca.info/) en el [Reto 2016 de la OSHWDEM Coruña](https://oshwdem.org/2016/10/reto-clone-wars-oshwdem-2016/), donde se va a construir la *teselación aperiórica de Penrose* con el mayor número de teselas hasta el momento
 
 ## Descargas
 
