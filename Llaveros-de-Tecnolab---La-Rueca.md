@@ -6,6 +6,7 @@
 
 ## Introducción
 
+Llaveros con el texto TecnoLab - La Rueca, que pueden ser personalizados con otros textos
 
 ## Descargas
 
