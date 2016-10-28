@@ -1,4 +1,46 @@
 ![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-25-Teselas-P2-Penrose-Tecnola-La-Rueca/images/Teselas-penrose-Tecnolab-1.jpg)
 
+## Repositorio
+
+[Github repo](https://github.com/TecnoLab/Objetos-3D/tree/master/2016-10-25-Teselas-P2-Penrose-Tecnola-La-Rueca)
+
+## Introducción
+
+Diseño derivado de las [Teselas P2 de Penrose](https://github.com/Obijuan/3D-parts/wiki/Piezas-para-la-Teselaci%C3%B3n-de-Penrose-P2), personalizadas con los textos "**Tecnolab**" y "**La Rueca**". Se han impreso unas cuantas para participar desde **Tecnolab-La Rueca** en el [Reto 2016 de la OSHWDEM Coruña](https://oshwdem.org/2016/10/reto-clone-wars-oshwdem-2016/), donde se va a construir la *teselación aperiórica de Penrose* con el mayor número de teselas hasta el momento
+
+## Descargas
+
+| Fichero       | Descripción |
+| ------------- |-------------|
+| []() | Fichero fuente, en **FreeCAD**  |
+| []() | **STL** |
+| []() |  **STL** |
+
+## Fotos
+
+| Fotos   |           |
+|------------|----------|
+| [[|width=300px]]     | [[|width=300px]] | 
+| [[|width=300px]]     | [[|width=300px]] | 
+
+
+## Autor
+[Juan González Gómez](https://github.com/Obijuan) (Obijuan)
+
+## Licencia
+
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/wiki/attribution-share-alike-creative-commons-license.png)
+
+Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
+## Enlaces
+* [Freecad](http://www.freecadweb.org/)
+* [Teselas P2 de Penrose, imprimibles](https://github.com/Obijuan/3D-parts/wiki/Piezas-para-la-Teselaci%C3%B3n-de-Penrose-P2)
+
+## Noticias
+* **28/Oct/2016**: Añadida la pieza a esta wiki
+
+
+
 
 
