@@ -18,7 +18,7 @@ Llaveros con el texto **TecnoLab - La Rueca**, que pueden ser personalizados con
 
 ## Fotos
 
-| Fotos   |           |
+| Album de fotos en Google  |           |
 |------------|----------|
 | [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-26-Llaveros-tecnolab/images/llavero-simple-1.jpg|width=300px]]     | [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-26-Llaveros-tecnolab/images/llavero-simple-3.png|width=300px]] | 
 | [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-26-Llaveros-tecnolab/images/llavero-simple-4.jpg|width=300px]]     |  | 
