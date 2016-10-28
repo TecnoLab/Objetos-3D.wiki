@@ -38,7 +38,7 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 
 ## Créditos
 
-* Esta pieza es un **diseño derivado** de las [Teselas P2 de Penrose imprimibles](https://github.com/Obijuan/3D-parts/wiki/Piezas-para-la-Teselaci%C3%B3n-de-Penrose-P2) por Obijuan
+* Esta pieza es un **diseño derivado** de las [Teselas P2 de Penrose imprimibles](https://github.com/Obijuan/3D-parts/wiki/Piezas-para-la-Teselaci%C3%B3n-de-Penrose-P2), por Obijuan
 
 ## Enlaces
 * [Freecad](http://www.freecadweb.org/)
