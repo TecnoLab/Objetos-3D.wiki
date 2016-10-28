@@ -2,7 +2,7 @@
 
 ## Repositorio
 
-[Github repo]()
+[Github repo](https://github.com/TecnoLab/Objetos-3D/tree/master/2016-10-26-Llaveros-tecnolab)
 
 ## Introducción
 
