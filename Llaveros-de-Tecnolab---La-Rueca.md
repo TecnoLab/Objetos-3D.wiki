@@ -6,7 +6,7 @@
 
 ## Introducción
 
-Llaveros con el texto **TecnoLab - La Rueca**, que pueden ser personalizados con otros textos. Diseñados en la herramienta libre [Freecad](http://www.freecadweb.org/), para que cualquiera pueda ver cómo están hechos, y los pueda modificar
+Llaveros con el texto [TecnoLab - La Rueca](http://tecnolab.larueca.info/), que pueden ser personalizados con otros textos. Diseñados en la herramienta libre [Freecad](http://www.freecadweb.org/), para que cualquiera pueda ver cómo están hechos, y los pueda modificar
 
 ## Descargas
 
