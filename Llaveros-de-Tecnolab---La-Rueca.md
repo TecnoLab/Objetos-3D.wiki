@@ -6,15 +6,15 @@
 
 ## Introducción
 
-Llaveros con el texto TecnoLab - La Rueca, que pueden ser personalizados con otros textos
+Llaveros con el texto **TecnoLab - La Rueca**, que pueden ser personalizados con otros textos. Diseñados en la herramienta libre [Freecad](http://www.freecadweb.org/), para que cualquiera pueda ver cómo están hechos, y los pueda modificar
 
 ## Descargas
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() | Fichero fuente, en **FreeCAD**  |
-| []() | **STL** |
-| []() |  **STEP** |
+| [Llavero-tecnolab-doble-cara.fcstd](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-26-Llaveros-tecnolab/Llavero-tecnolab-doble-cara.fcstd) | Llavero Tecnolab-La Rueca, a simple cara. Fichero fuente, en **FreeCAD**  |
+| [llavero-tecnolab-simple.stl](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-26-Llaveros-tecnolab/stl/llavero-tecnolab-simple.stl) | Llavero Tecnolab-La Rueca, simple cara. Para imprimir:**STL** |
+| [llavero-tecnolab-simple.step](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-26-Llaveros-tecnolab/step/llavero-tecnolab-simple.step) | Llavero Tecnolab-La Rueca, simple cara. Fichero **STEP** |
 
 ## Fotos
 
