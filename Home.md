@@ -5,6 +5,9 @@
 | [[|width=300px]] | [[|width=300px]] | 
 
 ## Autor
+
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/wiki/LogoTecnolab.png)
+
 * [Tecnolab](http://tecnolab.larueca.info/) - La Rueca Asociación
 
 ## Licencia
