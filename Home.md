@@ -1,8 +1,8 @@
 # Objetos imprimibles en 3D
 
-| [Teselas de Penrose TecnoLab]() | [Llavero de TecnoLab]()  |
+| [Teselas de Penrose TecnoLab](https://github.com/TecnoLab/Objetos-3D/wiki/Teselas-de-Penrose-Tecnolab) | [Llavero de TecnoLab]()  |
 |-----|---|
-| [[|width=300px]] | [[|width=300px]] | 
+| [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-25-Teselas-P2-Penrose-Tecnola-La-Rueca/images/Teselas-penrose-Tecnolab-1.jpg|width=300px]] | [[|width=300px]] | 
 
 ## Autor
 
