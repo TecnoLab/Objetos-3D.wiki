@@ -12,9 +12,9 @@ Diseño derivado de las [Teselas P2 de Penrose](https://github.com/Obijuan/3D-pa
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() | Fichero fuente, en **FreeCAD**  |
-| []() | **STL** |
-| []() |  **STL** |
+| [Teselas-penrose-tecnolab-larueca.fcstd](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-25-Teselas-P2-Penrose-Tecnola-La-Rueca/Teselas-penrose-tecnolab-larueca.fcstd) | Fichero fuente, en **FreeCAD**  |
+| [Teselas-Penrose-Tecnolab.stl](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-25-Teselas-P2-Penrose-Tecnola-La-Rueca/stl/Teselas-Penrose-Tecnolab.stl) | **STL** |
+| [Teselas-penrose-tecnolab.step](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-25-Teselas-P2-Penrose-Tecnola-La-Rueca/step/Teselas-penrose-tecnolab.step) |  **STEP** |
 
 ## Fotos
 
