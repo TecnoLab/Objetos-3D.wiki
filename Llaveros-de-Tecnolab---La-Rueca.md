@@ -51,6 +51,7 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 * [Freecad](http://www.freecadweb.org/)
 
 ## Noticias
+* **29/Oct/2016**: Añadida versión a doble cara
 * **28/Oct/2016**: Añadida la pieza a esta wiki
 
 
