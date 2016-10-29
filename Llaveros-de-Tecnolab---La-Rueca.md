@@ -19,7 +19,12 @@ Llaveros con el texto [TecnoLab - La Rueca](http://tecnolab.larueca.info/), que 
 | [llavero-tecnolab-simple.step](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-26-Llaveros-tecnolab/step/llavero-tecnolab-simple.step) | Llavero Tecnolab-La Rueca, simple cara. Fichero **STEP** |
 
 ### Llavero a doble cara
-TODO
+
+| Fichero       | Descripción |
+| ------------- |-------------|
+| [Llavero-tecnolab-doble-cara.fcstd](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-26-Llaveros-tecnolab/Llavero-tecnolab-doble-cara.fcstd) | Llavero Tecnolab-La Rueca, a doble. Fichero fuente, en **FreeCAD**  |
+| [llavero-tecnolab-doble.stl](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-26-Llaveros-tecnolab/stl/llavero-tecnolab-doble.stl) | Llavero Tecnolab-La Rueca, doble cara. Para imprimir:**STL** |
+| [llavero-tecnolab-doble.step](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-10-26-Llaveros-tecnolab/step/llavero-tecnolab-doble.step) | Llavero Tecnolab-La Rueca, doble cara. Fichero **STEP** |
 
 ## Fotos
 
