@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/images/pen-1.jpg)
 
 ## Repositorio
 
