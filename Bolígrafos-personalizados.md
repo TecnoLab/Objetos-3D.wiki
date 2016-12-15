@@ -12,6 +12,10 @@ Bolígrafo personalizable, que usamos en la primera sesión del [curso Breakers]
 
 | Fichero       | Descripción |
 | ------------- |-------------|
+| [boli-cuerpo.fcstd](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/boli-cuerpo.fcstd) | Cuerpo del boli. Fuentes en FreeCAD |
+| [boli-tapa.fcstd](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/boli-tapa.fcstd) | Tapa del boli. Fuentes en FreeCAD |
+| [Boli-obijuan.stl](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/stl/Boli-obijuan.stl) | Cuerpo del boli |
+| []() |  |
 | []() |  |
 | []() |  |
 | []() |  |
