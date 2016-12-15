@@ -6,7 +6,7 @@
 
 ## Introducción
 
-Bolígrafo personalizable, que usamos en la primera sesión del [curso Breakers](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki) en el Tecnolab La Rueca, como introducción al programa de diseño 3D FreeCAD
+Bolígrafo personalizable, que usamos en la primera sesión del [curso Breakers](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki) en el **Tecnolab La Rueca**, como introducción al programa de diseño 3D FreeCAD
 
 ## Descargas
 
