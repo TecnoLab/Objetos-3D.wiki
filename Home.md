@@ -1,6 +1,6 @@
 # Objetos imprimibles en 3D
 
-|                             |  [Bolígrafos personalizados]()   |
+|                             |  [Bolígrafos personalizados](https://github.com/TecnoLab/Objetos-3D/wiki/Bol%C3%ADgrafos-personalizados)   |
 | ----------------------------|----------------------------------|
 |                             |  Foto                            |
 
