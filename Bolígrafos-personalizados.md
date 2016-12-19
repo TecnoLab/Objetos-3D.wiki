@@ -23,7 +23,7 @@ Bolígrafo personalizable, que usamos en la primera sesión del [curso Breakers]
 
 | [Album de fotos en Google](https://goo.gl/photos/LwdfhSk4HjYxr1qv6)  |           |
 |------------|----------|
-| [[|width=300px]]     | [[|width=300px]] | 
+| [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/images/pen-2.png|width=300px]]     | [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/images/pen-3.jpg|width=300px]] | 
 
 
 ## Autor
