@@ -36,17 +36,17 @@ El boli ya está personalizado :-)
 
 ## Instrucciones de montaje
 
-### Paso 1: Imprimir el cuerpo del Boli
+* **Paso 1**: Imprimir el cuerpo del Boli
 
 Imprimir el cuerpo del bolígrafo y conseguir un boli bic típico 
 
 ![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/images/montaje-1.jpg)
 
-### Paso 2: Sacar el cartucho de tinta del boli bic
+*  **Paso 2**: Sacar el cartucho de tinta del boli bic
 
 ![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/images/montaje-2.jpg)
 
-### Paso 3: Meter el cartucho de tinta el cuerpo del boli
+* **Paso 3**: Meter el cartucho de tinta el cuerpo del boli
 
 ![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/images/montaje-3.jpg)
 
