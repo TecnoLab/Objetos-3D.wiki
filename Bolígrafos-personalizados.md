@@ -10,9 +10,15 @@ Bolígrafo personalizable, que usamos en la primera sesión del [curso Breakers]
 
 ## Personalizando el boli con FreeCAD
 
-1. Abrir el cuerpo del boli con Freecad
+Para **modificar el texto** que aparece en el boli, seguir los siguientes paso:
 
+* **Paso 1**: Bajar el fichero con el tipo de letra: [OpenSans-Bold.ttf](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/OpenSans/OpenSans-Bold.ttf)
 
+* **Paso 2**: Bajar y abrir el fichero [boli-cuerpo.fcstd](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/boli-cuerpo.fcstd)
+
+* **Paso 3**: Seleccionar el objeto **Texto-nombre** (está bajo *Boli/Texto-3D*) 
+
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/images/personalizacion-1.png)
 
 
 ## Instrucciones de montaje
