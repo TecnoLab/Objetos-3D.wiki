@@ -20,6 +20,19 @@ Para **modificar el texto** que aparece en el boli, seguir los siguientes paso:
 
 ![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/images/personalizacion-1.png)
 
+* **Paso 4**: En la parte inferior, en la pestaña *data*, seleccionar la propiedad *Font file*. Pinchar en los puntos de la derecha
+
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/images/personalizacion-2.png)
+
+* **Paso 5**: Seleccionar el fichero **OpenSans-Bold.ttf** con la tipografía. Pinchar en Open
+
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/images/personalizacion-3.png)
+
+* **Paso 6**: Seleccionar la propiedad **String** (del mismo objeto) y cambiar la cadena por el hombre que se quiera, por ejemplo "Alicia"
+
+![]()
+
+El boli ya está personalizado :-)
 
 ## Instrucciones de montaje
 
