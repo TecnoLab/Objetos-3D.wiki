@@ -2,7 +2,7 @@
 
 |                             |  [Bolígrafos personalizados](https://github.com/TecnoLab/Objetos-3D/wiki/Bol%C3%ADgrafos-personalizados)   |
 | ----------------------------|----------------------------------|
-|                             |  Foto                            |
+|                             | [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/images/pen-1.jpg|width=300px]]                          |
 
 
 | [Teselas de Penrose TecnoLab](https://github.com/TecnoLab/Objetos-3D/wiki/Teselas-de-Penrose-Tecnolab) | [Llaveros de TecnoLab](https://github.com/TecnoLab/Objetos-3D/wiki/Llaveros-de-Tecnolab---La-Rueca)  |
