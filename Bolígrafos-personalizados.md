@@ -12,14 +12,12 @@ Bolígrafo personalizable, que usamos en la primera sesión del [curso Breakers]
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| [boli-cuerpo.fcstd](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/boli-cuerpo.fcstd) | Cuerpo del boli. Fuentes en FreeCAD |
-| [boli-tapa.fcstd](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/boli-tapa.fcstd) | Tapa del boli. Fuentes en FreeCAD |
-| [Boli-obijuan.stl](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/stl/Boli-obijuan.stl) | Cuerpo del boli |
-| []() |  |
-| []() |  |
-| []() |  |
-| []() |  |
-
+| [boli-cuerpo.fcstd](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/boli-cuerpo.fcstd) | Cuerpo. Fuentes en **FreeCAD** |
+| [boli-tapa.fcstd](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/boli-tapa.fcstd) | Tapa. Fuentes en **FreeCAD** |
+| [Boli-obijuan.stl](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/stl/Boli-obijuan.stl) | Cuerpo, personalizado para Obijuan. **Fichero STL** |
+| [Boli-tapa.stl](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/stl/Boli-tapa.stl) | Tapa del boli. **Fichero STL** |
+| [Boli-obijuan.step](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/step/Boli-obijuan.step) | Cuerpo, personalizado para Obijuan. **Formato STEP** |
+| [https://github.com/TecnoLab/Objetos-3D/raw/master/2016-11-21-Boligrafo-personalizado/step/Boli-tapa.step](Boli-tapa.step) | Tapa. **Formato STEP** |
 
 ## Fotos
 
