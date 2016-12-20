@@ -84,6 +84,9 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 * [Pieza en Youmagine]()
 * [Freecad](http://www.freecadweb.org/)
 
+## Créditos
+* Este objeto es un diseño derivado de este [Bolígrafo](http://www.iearobotics.com/wiki/index.php?title=Bol%C3%ADgrafo), diseñado por Obijuan
+
 ## Noticias
 * **15/Dic/2016**: Añadida la pieza a esta wiki
 
