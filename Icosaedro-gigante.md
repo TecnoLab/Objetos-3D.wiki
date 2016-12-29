@@ -1,2 +1,12 @@
 ![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-foto-02.png)
 
+# Icosaedro gigante
+
+Diseños 3D y documentación para los cursos del  programa [#Breakers](http://www.fundacionorange.es/fablabs/breakers/) de la **Fundación Orange**
+
+[Acceso al repositorio con los ficheros](https://github.com/TecnoLab/Objetos-3D/tree/master/2016-12-23-Icosaedro-gigante)
+
+## Introducción
+
+TODO
+
