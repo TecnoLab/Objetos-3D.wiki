@@ -2,7 +2,7 @@
 
 # Icosaedro gigante
 
-Diseños 3D y documentación para los cursos del  programa [#Breakers](http://www.fundacionorange.es/fablabs/breakers/) de la **Fundación Orange**
+Diseños 3D y documentación del icosaedro gigante construido en los cursos del programa [#Breakers](http://www.fundacionorange.es/fablabs/breakers/) de la **Fundación Orange**
 
 [Acceso al repositorio con los ficheros](https://github.com/TecnoLab/Objetos-3D/tree/master/2016-12-23-Icosaedro-gigante)
 
