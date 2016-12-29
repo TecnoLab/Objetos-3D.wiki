@@ -19,3 +19,5 @@ Utilizamos el [mismo tipo de piezas que las del domo](https://github.com/TecnoLa
 Modelos 3D en FreeCAD del icosaedro, para entender sus **propiedades geométricas y constructivas**. Como ejemplo, se ha usado un icosaedro de aristas de 1m. Para construir icosaedors de otros diámetros sólo hay que **modificar la longitud de las aristas**
 
 ### Modelo alámbrico o geométrico
+
+El modelo geométrico está formado por líneas unidas. Permite realizar mediciones fácilmente, y comprender las propiedades geométricas del domo. Todas las aristas son de la misma longitud.
