@@ -24,3 +24,10 @@ El **modelo geométrico** está formado por líneas unidas. Permite realizar med
 
 ![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-foto-03.png)
 
+### Modelo de superficies
+
+En este modelo se muestran las caras que componen el icosaedro. Permite ver muy rápidamente las construcciones geométricas: **Triángulos**
+
+![]()
+
+### Modelo de construcción
