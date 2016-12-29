@@ -13,3 +13,9 @@ El [icosaedro](https://es.wikipedia.org/wiki/Icosaedro) es un poliedro regular d
 En los [cursos de Breakers](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki), construimos un **icosaedro gigante**, de casi 2m de diámetro, formado a partir de listones de madera de 10mm de diámetro y 1m de longitud
 
 Utilizamos el [mismo tipo de piezas que las del domo](https://github.com/TecnoLab/domocraft/wiki), para la unión entre los listones
+
+## Modelo 3D del icosaedro
+
+Modelos 3D en FreeCAD del icosaedro, para entender sus **propiedades geométricas y constructivas**. Como ejemplo, se ha usado un icosaedro de aristas de 1m. Para construir icosaedors de otros diámetros sólo hay que **modificar la longitud de las aristas**
+
+### Modelo alámbrico o geométrico
