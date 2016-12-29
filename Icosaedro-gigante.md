@@ -34,7 +34,7 @@ En este modelo se muestran las caras que componen el icosaedro. Permite ver muy 
 
 En este modelo se muestra el icosaedro construido con las **piezas imprimibles en 3D** y **listones cilíndricos**. Todas los elementos tienen espesor, a diferencia de los anteriores
 
-![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-12.png)
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-foto-05.jpg)
 
 Se utilizan **2 tipos de piezas** para las uninones: **Nodo pentagonal** (Piezas roja) y **Nodo hexagonal** (Piezas verdes). Ambos tienen unos huecos esféricos, de 20mm de diámetro
 
