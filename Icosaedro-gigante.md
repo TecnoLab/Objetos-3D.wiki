@@ -26,7 +26,7 @@ El **modelo geométrico** está formado por líneas unidas. Permite realizar med
 
 ### Modelo de superficies
 
-En este modelo se muestran las caras que componen el icosaedro. Permite ver muy rápidamente las construcciones geométricas: **Triángulos**
+En este modelo se muestran las caras que componen el icosaedro. Permite ver muy rápidamente las construcciones geométricas: **Triángulos** y **Pentágonos**
 
 ![]()
 
