@@ -20,7 +20,7 @@ Modelos 3D en FreeCAD del icosaedro, para entender sus **propiedades geométrica
 
 ### Modelo alámbrico o geométrico
 
-El modelo geométrico está formado por líneas unidas. Permite realizar mediciones fácilmente, y comprender las propiedades geométricas del domo. Todas las aristas son de la misma longitud.
+El **modelo geométrico** está formado por líneas unidas. Permite realizar mediciones fácilmente, y comprender las propiedades geométricas del domo. Todas las aristas son de la misma longitud.
 
 ![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-foto-03.png)
 
