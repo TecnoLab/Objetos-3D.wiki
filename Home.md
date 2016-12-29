@@ -2,7 +2,7 @@
 
 |   |  [Icosaedro Gigante](https://github.com/TecnoLab/Objetos-3D/wiki/Icosaedro-gigante) |
 |----|-------|
-| Hola | Hola |
+|    | Hola |
   
 
 | [Domo](https://github.com/TecnoLab/domocraft/wiki)                            |  [Bolígrafos personalizados](https://github.com/TecnoLab/Objetos-3D/wiki/Bol%C3%ADgrafos-personalizados)   |
