@@ -10,6 +10,8 @@ Diseños 3D y documentación del icosaedro gigante construido en los cursos del 
 
 [El icosaedro](https://es.wikipedia.org/wiki/Icosaedro) es un poliedro regular de 20 caras, y uno de los 5 [sólidos platónicos](https://es.wikipedia.org/wiki/S%C3%B3lidos_plat%C3%B3nicos)
 
+En los [cursos de Breakers](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/wiki), construimos un icosaedro gigante, ...
+
 TODO
 
 
