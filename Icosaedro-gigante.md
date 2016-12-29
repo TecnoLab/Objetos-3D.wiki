@@ -31,3 +31,51 @@ En este modelo se muestran las caras que componen el icosaedro. Permite ver muy 
 ![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-foto-04.png)
 
 ### Modelo de construcción
+
+TODO
+
+## Listado de materiales
+
+TODO
+
+## Montaje del icosaedro
+
+TODO
+
+## Descarga de Piezas y ficheros
+
+TODO
+
+### Piezas imprimibles
+
+TODO
+
+### Ensamblaje del icosaedro
+
+TODO
+
+## Fotos
+
+TODO
+
+# Autor
+
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/wiki/LogoTecnolab.png)
+
+* [Juan González (Obijuan)](https://github.com/Obijuan) -  [Tecnolab](http://tecnolab.larueca.info/) - La Rueca Asociación
+
+# Licencia
+
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/wiki/attribution-share-alike-creative-commons-license.png)
+
+[Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
+# Créditos
+
+Las piezas del icosaedro son un rediseño en **FreeCAD** de las [piezas domekit](http://www.thingiverse.com/thing:8985) creadas por [EFFALO](http://www.thingiverse.com/EFFALO/about)
+
+# Enlaces
+
+* [Icosaedro en Youmagine]()
+* [Freecad](http://www.freecadweb.org/)
+
