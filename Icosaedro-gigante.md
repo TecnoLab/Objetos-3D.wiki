@@ -38,7 +38,7 @@ En este modelo se muestra el icosaedro construido con las **piezas imprimibles e
 
 Se utilizan **2 tipos de piezas** para las uninones: **Nodo pentagonal** (Piezas roja) y **Nodo hexagonal** (Piezas verdes). Ambos tienen unos huecos esféricos, de 20mm de diámetro
 
-| [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-09.png|width=300px]] | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-10.png|width=300px]]
+| [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-foto-06.png|width=300px]] | [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-foto-07.png|width=300px]]
 |------------------|-----------------
 
 En ellos se encajan unos **tetones con cabeza esférica**:
