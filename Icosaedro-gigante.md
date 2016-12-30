@@ -36,21 +36,21 @@ En este modelo se muestra el icosaedro construido con las **piezas imprimibles e
 
 ![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-foto-05.jpg)
 
-Se utilizan **2 tipos de piezas** para las uninones: **Nodo pentagonal** (Piezas roja) y **Nodo hexagonal** (Piezas verdes). Ambos tienen unos huecos esféricos, de 20mm de diámetro
+Se utilizan **Nodos pentagonales** para las uniones de las varillas en cada vértice, aunque también se pueden utilizar los hexagonales del domo, dejando sin conectar el sexto. Al ser uniones articuladas funcionan igual las de 5 que las de 6.
 
 | [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-foto-06.png|width=300px]] | [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-foto-07.png|width=300px]]
 |------------------|-----------------
 
-En ellos se encajan unos **tetones con cabeza esférica**:
+En el nodo pentagonal se encajan unos **tetones con cabeza esférica**:
 
 ![](https://github.com/TecnoLab/domocraft/raw/master/images/domo-11.png)
 
-Como aristas del domo, se usan **listones cilíncricos** de madera de Haya de **10mm de diámetro**. En cada extremo se acopla un tetón. Se unen mediante un **tornillo M3x10** que hace de prisionero. Cada tetón lleva empotrada una **tuerca M3** para atornillar el prisionero:
+Como aristas del icosaedro, se usan **listones cilíncricos** de madera de Haya de **10mm de diámetro**. En cada extremo se acopla un tetón. Se unen mediante un **tornillo M3x10** que hace de prisionero. Cada tetón lleva empotrada una **tuerca M3** para atornillar el prisionero:
 
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-14.png|width=300px]] | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-15.png|width=300px]]
 |-------|-------
 
-En los **nodos pentagonales** confluyen **5 listones de tipo A**, y en los **nodos hexagonales 2 de tipo A** y **4 de tipo B**. La unión teton-nodo es un **sistema de rótula**, que permite que las varillas se muevan con dos grados de libertad. De esta forma se absorben las tolerancias, y el montaje es más fácil
+La unión teton-nodo es un **sistema de rótula**, que permite que las varillas se muevan con dos grados de libertad. De esta forma se absorben las tolerancias, y el montaje es más fácil
 
 | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-02.png|width=300px]] | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-13.png|width=300px]]
 |-------|------
