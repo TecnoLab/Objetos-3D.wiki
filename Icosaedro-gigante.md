@@ -56,7 +56,22 @@ Los tetones se introducen en los nodos ejerciendo presión
 
 ## Listado de materiales
 
-TODO
+Todo el **listado de materiales** se encuentra en el propio archivo de FreeCAD:
+
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-foto-8.png)
+
+Los **elementos necesarios** son:
+* **Piezas impresas en 3D**:
+ * Nodos pentagonales: 12
+ * Tetones: 60
+
+* **Tornillería**:
+ * Tornillos M3 x 10mm: 60
+ * Tuercas M3: 60
+
+* **Varillas de madera** de Haya de 10mm, y 1m de largo: 30
+
+Estas varillas se pueden encontrar en *Leroy Merlin* y *CMB bricolaje*
 
 ## Montaje del icosaedro
 
