@@ -52,9 +52,6 @@ Como aristas del icosaedro, se usan **listones cilíncricos** de madera de Haya 
 
 La unión teton-nodo es un **sistema de rótula**, que permite que las varillas se muevan con dos grados de libertad. De esta forma se absorben las tolerancias, y el montaje es más fácil
 
-| [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-02.png|width=300px]] | [[https://github.com/TecnoLab/domocraft/raw/master/images/domo-13.png|width=300px]]
-|-------|------
-
 Los tetones se introducen en los nodos ejerciendo presión
 
 ## Listado de materiales
