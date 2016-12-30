@@ -71,7 +71,7 @@ Los **elementos necesarios** son:
 
 * **Varillas de madera** de Haya de 10mm, y 1m de largo: 30
 
-Estas varillas se pueden encontrar en *Leroy Merlin* y *CMB bricolaje*
+Estas varillas se pueden encontrar en **Leroy Merlin** y **CMB bricolaje**
 
 ## Montaje del icosaedro
 
