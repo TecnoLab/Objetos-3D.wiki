@@ -124,7 +124,11 @@ La estructura se descompone en *2 pentágonos de referencia*, el superior y el i
 
 ## Fotos
 
-TODO
+* [Album de fotos en Google](https://goo.gl/photos/AgWT2RdAjGvqaaWf7)
+
+|  [[|width=400px]]   |  [[|width=400px]]  |
+|-----|-----|
+| [[|width=400px]]  |   [[|width=400px]]    |
 
 # Autor
 
