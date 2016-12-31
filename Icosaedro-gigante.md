@@ -151,6 +151,6 @@ Las piezas del icosaedro son un rediseño en **FreeCAD** de las [piezas domekit]
 
 # Enlaces
 
-* [Icosaedro en Youmagine]()
+* [Icosaedro en Youmagine](https://www.youmagine.com/designs/huge-dodecahedron)
 * [Freecad](http://www.freecadweb.org/)
 
