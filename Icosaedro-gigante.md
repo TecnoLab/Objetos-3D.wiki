@@ -100,6 +100,8 @@ La estructura se descompone en *2 pentágonos de referencia*, el superior y el i
 
 ## Descarga de Piezas y ficheros
 
+### Piezas imprimibles
+
 | Fichero       | Descripción |
 | ------------- |-------------|
 | [hubs.fcstd](https://github.com/TecnoLab/domocraft/raw/master/hubs.fcstd) |  Nodo pentagonal. Fichero fuente, en **FreeCAD**  |
@@ -109,10 +111,6 @@ La estructura se descompone en *2 pentágonos de referencia*, el superior y el i
 | [hub-5.step](https://github.com/TecnoLab/domocraft/raw/master/step/hub-5.step) |  Nodo pentagonal. Fichero **STEP**  |
 | [strutcap.step](https://github.com/TecnoLab/domocraft/raw/master/step/strutcap.step) |  Tetón. Fichero en **STEP**  |
 
-
-### Piezas imprimibles
-
-TODO
 
 ### Ensamblaje del icosaedro
 
