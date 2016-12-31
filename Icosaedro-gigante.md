@@ -128,10 +128,8 @@ La estructura se descompone en *2 pentágonos de referencia*, el superior y el i
 
 |  [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-foto-10.jpg|width=400px]]   |  [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-foto-11.jpg|width=400px]]  |
 |-----|-----|
-| [[|width=400px]]  |   [[|width=400px]]    |
-| [[|width=400px]]  |   [[|width=400px]]    |
-| [[|width=400px]]  |   [[|width=400px]]    |
-| [[|width=400px]]  |   [[|width=400px]]    |
+| [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-foto-12.jpg|width=400px]]  |   [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-foto-13.jpg|width=400px]]    |
+| [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-foto-14.jpg|width=400px]]  |      |
 
 # Autor
 
