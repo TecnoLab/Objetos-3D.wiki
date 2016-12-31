@@ -75,7 +75,13 @@ Estas varillas se pueden encontrar en **Leroy Merlin** y **CMB bricolaje**
 
 ## Montaje del icosaedro
 
-TODO
+Esta es la **planta** (vista superior) del icosaedro:
+
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-foto-09.jpg)
+
+A partir de ella obtenemos el **plano de refencia** para su montaje:
+
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-plano-01.png)
 
 ## Descarga de Piezas y ficheros
 
