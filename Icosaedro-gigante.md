@@ -102,7 +102,7 @@ La estructura se descompone en *2 pentágonos de referencia*, el superior y el i
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| [hubs.fcstd](https://github.com/TecnoLab/domocraft/raw/master/hubs.fcstd) |  Nodos pentagonales y hexagonales. Fichero fuente, en **FreeCAD**  |
+| [hubs.fcstd](https://github.com/TecnoLab/domocraft/raw/master/hubs.fcstd) |  Nodo pentagonal. Fichero fuente, en **FreeCAD**  |
 | [strutcap.fcstd](https://github.com/TecnoLab/domocraft/raw/master/strutcap.fcstd) | Tetón. Fichero fuente, en **FreeCAD**  |
 | [hub-5.stl](https://github.com/TecnoLab/domocraft/raw/master/stl/hub-5.stl) |  Nodo pentagonal. Fichero para imprimir, **STL**  |
 | [strutcap.stl](https://github.com/TecnoLab/domocraft/raw/master/stl/strutcap.stl) |  Tetón. Fichero para imprimir, **STL** |
