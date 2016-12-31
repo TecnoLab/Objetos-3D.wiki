@@ -116,7 +116,7 @@ La estructura se descompone en *2 pentágonos de referencia*, el superior y el i
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| []() |  Icosaedro en 3D. Modelo geométrico, de superficies y constructivo. Fichero fuente, en **FreeCAD**  |
+| [icosaedro-3D.fcstd](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/icosaedro-3D.fcstd) |  Icosaedro en 3D. Modelo geométrico, de superficies y constructivo. Fichero fuente, en **FreeCAD**  |
 | []() |  Icosaedro en 3D. Modelo de montaje. Fichero en **STEP**  |
 | []() |  Icosaedro en 3D. Modelo de montaje. Fichero en **STL** |
 | []() | Plano de referencia para el montaje (Planta). Formato SVG
