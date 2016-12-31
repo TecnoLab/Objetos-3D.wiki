@@ -91,7 +91,7 @@ La estructura se descompone en *2 pentágonos de referencia*, el superior y el i
 |----------|--------------|
 | [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-plano-02.png|width=300px]] | **Paso 1**: Montaje del pentágono inferior, apoyado en el suelo  |
 | [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-plano-03.png|width=300px]] | **Paso 2**: Sobre el inferior, hacemos otro pentágono, pero rotado con respecto al inferior, de forma que sus vértices sobresalgan por el punto medio de las aristas del inferior  |
-| [[|width=300px]] | **Paso x**:   |
+| [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-plano-04.png|width=300px]] | **Paso 3**: Colocar las varillas laterales. Por cada vértice del pentágono inferior salen 2 varillas hacia dos vértices del pentágono superior. El pentágono superior quedará levantado a una altura del suelo |
 | [[|width=300px]] | **Paso x**:   |
 | [[|width=300px]] | **Paso x**:   |
 | [[|width=300px]] | **Paso x**:   |
