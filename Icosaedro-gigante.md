@@ -114,7 +114,13 @@ La estructura se descompone en *2 pentágonos de referencia*, el superior y el i
 
 ### Ensamblaje del icosaedro
 
-TODO
+| Fichero       | Descripción |
+| ------------- |-------------|
+| []() |  Icosaedro en 3D. Modelo geométrico, de superficies y constructivo. Fichero fuente, en **FreeCAD**  |
+| []() |  Icosaedro en 3D. Modelo de montaje. Fichero en **STEP**  |
+| []() |  Icosaedro en 3D. Modelo de montaje. Fichero en **STL** |
+| []() | Plano de referencia para el montaje (Planta). Formato SVG
+| []() | Plano de referencia para el montaje (Planta). Formato PDF
 
 ## Fotos
 
