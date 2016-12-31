@@ -4,6 +4,8 @@
 
 Diseños 3D y documentación del icosaedro gigante construido en los cursos del programa [#Breakers](http://www.fundacionorange.es/fablabs/breakers/) de la **Fundación Orange**
 
+![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/Logo-breakers.jpg)
+
 [Acceso al repositorio con los ficheros](https://github.com/TecnoLab/Objetos-3D/tree/master/2016-12-23-Icosaedro-gigante)
 
 ## Introducción
