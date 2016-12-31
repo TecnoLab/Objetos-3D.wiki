@@ -83,6 +83,23 @@ A partir de ella obtenemos el **plano de refencia** para su montaje:
 
 ![](https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-plano-01.png)
 
+La estructura se descompone en *2 pentágonos de referencia*, el superior y el inferior, que se usen mediente 10 varillas laterales inclinadas. Luego se pone la tapa superior, y finalmente la inferior
+
+**Para montar el icosaedro seguimos los siguientes pasos**:
+
+|  Imagen  |  Descripción |
+|----------|--------------|
+| [[|width=300px]] | **Paso 1**: Montaje del pentágono inferior, apoyado en el suelo  |
+| [[|width=300px]] | **Paso x**:   |
+| [[|width=300px]] | **Paso x**:   |
+| [[|width=300px]] | **Paso x**:   |
+| [[|width=300px]] | **Paso x**:   |
+| [[|width=300px]] | **Paso x**:   |
+| [[|width=300px]] | **Paso x**:   |
+| [[|width=300px]] | **Paso x**:   |
+| [[|width=300px]] | **Paso x**:   |
+
+
 ## Descarga de Piezas y ficheros
 
 TODO
