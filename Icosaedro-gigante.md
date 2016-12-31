@@ -94,10 +94,8 @@ La estructura se descompone en *2 pentágonos de referencia*, el superior y el i
 | [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-plano-04.png|width=300px]] | **Paso 3**: Colocar las varillas laterales. Por cada vértice del pentágono inferior salen 2 varillas hacia dos vértices del pentágono superior. El pentágono superior quedará levantado a una altura del suelo |
 | [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-plano-05.png|width=300px]] | **Paso 4**: Sobre el suelo, crear una estrella con 5 varillas y un conector pentagonal en el centro  |
 | [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-plano-06.png|width=300px]] | **Paso 5**: Colocar la estrella sobre el pentágono superior, formando un tejado  |
-| [[|width=300px]] | **Paso x**:   |
-| [[|width=300px]] | **Paso x**:   |
-| [[|width=300px]] | **Paso x**:   |
-| [[|width=300px]] | **Paso x**:   |
+| [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-plano-07.png|width=300px]] | **Paso 6**: Crear otra estrella con las últimas 5 varillas y el conector pentagonal, sobre el suelo   |
+| [[https://github.com/TecnoLab/Objetos-3D/raw/master/2016-12-23-Icosaedro-gigante/image/icosaedro-plano-08.png|width=300px]] | **Paso 7**: Colocar la estrella en el pentágono inferior. Para ello inclinar el icosaedro de forma que apoyo sobre una de las caras laterales. Ya tenemos nuestro icosaedro montado :-)  |
 
 
 ## Descarga de Piezas y ficheros
